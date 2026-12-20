@@ -1,0 +1,23 @@
+{
+  "name": "krypteia-circuits",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The Krypteia transact circuit, its Groth16 keys and the record of the trusted setup",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "compile": "bash scripts/compile.sh",
+    "check": "node scripts/check-ceremony.mjs",
+    "verify": "bash scripts/verify-ceremony.sh",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "snarkjs": "0.7.6"
+  },
+  "devDependencies": {
+    "circomlib": "2.0.5"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
