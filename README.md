@@ -76,12 +76,10 @@ installed from npm and not copied into this repository.
 
 ## Related
 
-| Repository | What it holds |
-| :--- | :--- |
-| [contracts](https://github.com/krypteia-apps/contracts) | The pool and the verifier contract |
-| [verify](https://github.com/krypteia-apps/verify) | Checks the deployed contracts against the source |
-| [docs](https://github.com/krypteia-apps/docs) | How notes, proofs and association sets work |
+- [contracts](https://github.com/krypteia-apps/contracts): the pool and the verifier contract
+- [verify](https://github.com/krypteia-apps/verify): checks the deployed contracts against the source
+- [docs](https://github.com/krypteia-apps/docs): how notes, proofs and association sets work
 
 ## License
 
-[MIT](LICENSE)
+MIT
