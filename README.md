@@ -37,10 +37,11 @@ The circuit checks that:
 | Path | Contents |
 | :--- | :--- |
 | `circuits/transact.circom` | The circuit |
-| `keys/transact.zkey` | The final proving key (10.9 MB), the same file the app loads in the browser |
+| `keys/transact.zkey` | The final proving key (10.9 MB). Not stored here: `npm run fetch-zkey` downloads the same file the app loads in the browser and checks its sha256 |
 | `keys/vkey.json` | The verification key |
 | `keys/Groth16Verifier.sol` | The Solidity verifier exported from the proving key, deployed on mainnet |
 | `ceremony/TRANSCRIPT.md` | The contributions, their hashes and the sha256 of every output |
+| `scripts/fetch-zkey.sh` | Downloads the proving key from the site and checks it against the transcript |
 | `scripts/compile.sh` | Compiles the circuit with `circom` |
 | `scripts/verify-ceremony.sh` | Checks the circuit, the proving key, the verification key and the verifier against each other |
 | `scripts/check-ceremony.mjs` | Reads the contributions stored in the proving key |
@@ -58,6 +59,7 @@ You need Node 20 or later, [circom](https://docs.circom.io) 2.1.6 or later, and 
 
 ```bash
 npm ci
+npm run fetch-zkey                               # the proving key, checked against the transcript
 npm test                                         # hashes, key shape, contribution check, and the compile when circom is installed
 bash scripts/verify-ceremony.sh path/to/pot15.ptau
 ```

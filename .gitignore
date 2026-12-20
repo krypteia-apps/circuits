@@ -3,3 +3,4 @@ node_modules/
 *.ptau
 *.r1cs
 *.sym
+keys/transact.zkey

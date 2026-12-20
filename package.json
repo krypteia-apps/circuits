@@ -7,6 +7,7 @@
   "type": "module",
   "scripts": {
     "compile": "bash scripts/compile.sh",
+    "fetch-zkey": "bash scripts/fetch-zkey.sh",
     "check": "node scripts/check-ceremony.mjs",
     "verify": "bash scripts/verify-ceremony.sh",
     "test": "node --test test/*.test.mjs"
